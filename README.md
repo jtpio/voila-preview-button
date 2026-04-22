@@ -4,11 +4,7 @@
 
 A JupyterLab extension that adds a new button to the Voila Preview widget
 
-
-
 https://github.com/user-attachments/assets/1b41dcc3-2d01-4d61-8ee1-f47087969ec3
-
-
 
 ## Requirements
 
